@@ -114,17 +114,16 @@ footer p + p { margin-top: 6px; }
 <div class="intro">
   <div class="wrap">
     <h1>Mill</h1>
-    <p class="lede">A parametric CAD program for the desktop</p>
-    <p class="about">A part is built from a list of features (profiles, extrudes, holes, fillets) that each remain editable. An assembly places parts and holds the parts together with mates.</p>
+    <p class="lede">An open-source parametric CAD program</p>
     <div class="buttons">
       <a class="btn primary" href="https://github.com/cconroy20/mill/releases/latest/download/Mill-mac-arm64.zip">Download for Mac</a>
       <a class="btn" href="#download">Windows and Linux</a>
       <a class="btn" href="https://github.com/cconroy20/mill">Source on GitHub</a>
     </div>
-    <p class="status">Free software under the GPL. Mill is in active development and is evolving rapidly. Use with caution.</p>
+    <p class="status">Free software under GPL. Mill is in active development and is evolving rapidly. Use with caution.</p>
     <figure class="shot">
       <a href="images/stand.jpg"><img src="images/stand.jpg" width="2400" height="1500" alt="The Mill window with an assembly of a thruster on a test stand, drawn in the Render view with a ground shadow"></a>
-      <figcaption>A thruster test stand in the Render view. Window &gt; Make a Part builds the thruster step by step.</figcaption>
+      <figcaption>A thruster test stand in Render view. Window &gt; Make a Part shows how this is built step by step.</figcaption>
     </figure>
   </div>
 </div>
@@ -136,8 +135,7 @@ footer p + p { margin-top: 6px; }
     <div class="feature">
       <div class="text">
         <h3>Very large assemblies</h3>
-        <p>An assembly can hold more than half a million placed parts. Parts too small to see on screen are drawn as boxes or not drawn at all. Copies of one part are drawn together in one batch.</p>
-        <p>A STEP file of 50 MB or more is read straight from disk into a geometry cache. A 370 MB STEP file of 5500 solids saves as a 2 MB assembly that reopens in approximately one second.</p>
+        <p>Mill efficiently handles assemblies containing more than a million  parts. </p>
       </div>
       <figure>
         <video src="images/large-assembly.mp4" poster="images/large-assembly.jpg" width="1440" height="960" autoplay muted loop playsinline aria-label="An instrument assembly turning once while its parts move apart and back together"></video>
@@ -159,9 +157,8 @@ footer p + p { margin-top: 6px; }
 
     <div class="feature">
       <div class="text">
-        <h3>SolidWorks files</h3>
-        <p>Mill opens SolidWorks parts and assemblies from SolidWorks 2015 and later, with no copy of SolidWorks needed. Where the features of a part rebuild, the part opens with a feature list that can be edited.</p>
-        <p>STEP, DXF and SVG files open as well. Round holes in an imported solid become Hole features.</p>
+        <h3>Importing files</h3>
+        <p>Mill opens SolidWorks parts and assemblies from SolidWorks 2015 and later. Where the features of a part rebuild, the part opens with a feature list that can be edited.  STEP, DXF and SVG files open as well.</p>
       </div>
       <figure>
         <a href="images/solidworks.jpg"><img src="images/solidworks.jpg" alt="A machined test part opened from a SolidWorks file, with its feature list in the left panel" loading="lazy"></a>
@@ -183,8 +180,7 @@ footer p + p { margin-top: 6px; }
     <div class="feature">
       <div class="text">
         <h3>Typed requests to Claude</h3>
-        <p>The Claude box takes typed requests, such as “make the plate 316 stainless” or “do the holes of the lid line up with the base?” Undo reverses each request.</p>
-        <p>The box is optional and uses the Claude Code sign-in on the computer. Claude works with no permission prompts, so the box suits work that you would let Claude Code do unattended.</p>
+        <p>The Claude box takes typed requests, such as “make the plate 316 stainless” or “do the holes of the lid line up with the base?” Undo reverses each request. Claude works with no permission prompts, so the box suits work that you would let Claude Code do unattended.</p>
       </div>
       <figure>
         <a href="images/claude.jpg"><img src="images/claude.jpg" alt="The Claude box of Mill with a typed request beside a part" loading="lazy"></a>
@@ -227,7 +223,7 @@ footer p + p { margin-top: 6px; }
         <p>Run <code>sudo apt install ./Mill-linux-amd64.deb</code>, or make the AppImage executable with <code>chmod +x</code> and run the file.</p>
       </div>
     </div>
-    <p class="notes">The app contains the geometry kernel. No other software is required. The apps are not signed with a developer certificate, so each system asks for a confirmation at the first launch. The Mac build is the one in daily use. The Windows and Linux builds pass the same tests but have had little use on real machines. Older versions are on the <a href="https://github.com/cconroy20/mill/releases">releases page</a>.</p>
+    <p class="notes">The app contains the geometry kernel. No other software is required. The apps are not signed with a developer certificate, so each system asks for a confirmation at the first launch.  Older versions are on the <a href="https://github.com/cconroy20/mill/releases">releases page</a>.</p>
   </div>
 </section>
 
