@@ -50,6 +50,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-si
 .btn:hover { text-decoration: none; border-color: #b9c3d3; }
 .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
 .btn.primary:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+.version { margin-top: 14px; font-size: 15px; color: var(--muted); }
 .status { margin-top: 18px; font-size: 14px; color: var(--muted); }
 .shot { margin: 46px auto 0; max-width: 1160px; }
 .shot img, .shot video { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow); }
@@ -106,7 +107,6 @@ footer p + p { margin-top: 6px; }
     <nav>
       <a href="#features">Features</a>
       <a href="#download">Download</a>
-      <a href="https://github.com/cconroy20/mill">GitHub</a>
     </nav>
   </div>
 </header>
@@ -117,9 +117,10 @@ footer p + p { margin-top: 6px; }
     <p class="lede">An open-source parametric CAD program</p>
     <div class="buttons">
       <a class="btn primary" href="https://github.com/cconroy20/mill/releases/latest/download/Mill-mac-arm64.zip">Download for Mac</a>
-      <a class="btn" href="#download">Windows and Linux</a>
-      <a class="btn" href="https://github.com/cconroy20/mill">Source on GitHub</a>
+      <a class="btn primary" href="https://github.com/cconroy20/mill/releases/latest/download/Mill-windows-x64-setup.exe">Download for Windows</a>
+      <a class="btn primary" href="https://github.com/cconroy20/mill/releases/latest/download/Mill-linux-x86_64.AppImage">Download for Linux</a>
     </div>
+    <p class="version">Version 0.32, released December 11, 2026</p>
     <p class="status">Free software under GPL. Mill is in active development and is evolving rapidly. Use with caution.</p>
     <figure class="shot">
       <a href="images/stand.jpg"><img src="images/stand.jpg" width="2400" height="1500" alt="The Mill window with an assembly of a thruster on a test stand, drawn in the Render view with a ground shadow"></a>
