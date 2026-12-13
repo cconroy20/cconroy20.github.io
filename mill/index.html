@@ -124,7 +124,7 @@ footer p + p { margin-top: 6px; }
         <a href="https://github.com/cconroy20/mill/releases/latest/download/Mill-windows-x64-setup.exe" aria-label="Download for Windows"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v7.5M4.75 6.75 8 10l3.25-3.25M3 13h10"/></svg>Windows</a>
       </div>
     </div>
-    <p class="version">Version 0.32, released December 11, 2026</p>
+    <p class="version" id="version">Version 0.33, released December 12, 2026</p>
     <p class="status">Free software under GPL. Mill is in active development and is evolving rapidly. Use with caution.</p>
     <figure class="shot">
       <a href="images/stand.jpg"><img src="images/stand.jpg" width="2400" height="1500" alt="The Mill window with an assembly of a thruster on a test stand, drawn in the Render view with a ground shadow"></a>
@@ -238,6 +238,21 @@ footer p + p { margin-top: 6px; }
     <p>Mill is built on OpenCASCADE, replicad, three.js and Electron. Copyright © 2026 <a href="https://cconroy20.github.io">Charlie Conroy</a>.</p>
   </div>
 </footer>
+
+<script>
+// The download links name /releases/latest, so they follow each release. The version line is
+// written here by hand and then refreshed from the newest release on GitHub.
+fetch("https://api.github.com/repos/cconroy20/mill/releases/latest")
+  .then((r) => (r.ok ? r.json() : null))
+  .then((rel) => {
+    if (!rel || !rel.tag_name || !rel.published_at) return;
+    const when = new Date(rel.published_at).toLocaleDateString("en-US",
+      { month: "long", day: "numeric", year: "numeric", timeZone: "America/New_York" });
+    document.getElementById("version").textContent =
+      "Version " + rel.tag_name.replace(/^v/, "") + ", released " + when;
+  })
+  .catch(() => {});
+</script>
 
 </body>
 </html>
