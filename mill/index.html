@@ -124,7 +124,7 @@ footer p + p { margin-top: 6px; }
         <a href="https://github.com/cconroy20/mill/releases/latest/download/Mill-windows-x64-setup.exe" aria-label="Download for Windows"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v7.5M4.75 6.75 8 10l3.25-3.25M3 13h10"/></svg>Windows</a>
       </div>
     </div>
-    <p class="version" id="version">Version 0.33, released December 12, 2026</p>
+    <p class="version" id="version">Version 0.36, released December 22, 2026</p>
     <p class="status">Free software under GPL. Mill is in active development and is evolving rapidly. Use with caution.</p>
     <figure class="shot">
       <a href="images/stand.jpg"><img src="images/stand.jpg" width="2400" height="1500" alt="The Mill window with an assembly of a thruster on a test stand, drawn in the Render view with a ground shadow"></a>
@@ -152,7 +152,7 @@ footer p + p { margin-top: 6px; }
       <div class="text">
         <h3>Automatic drawings</h3>
         <p>Export &gt; Drawing lays out the views at a standard scale. The dimensions, hole callouts and geometric tolerancing (ASME Y14.5) are read from the solid.</p>
-        <p>A check lists the holes, faces and edges that the sheet does not dimension. Most items come with a button that closes the gap, such as a view to turn on or a hidden dimension to show. Assembly drawings carry balloons and a parts list. A sheet saves as PDF or DXF.</p>
+        <p>A check lists the holes, faces and edges that the sheet does not dimension. Most items come with a button that closes the gap, such as a view to turn on or a hidden dimension to show. Assembly drawings carry balloons and a parts list. Parts of the same shape share a balloon and a line of the parts list, even where the file does not link the parts. A sheet saves as PDF or DXF.</p>
       </div>
       <figure>
         <a href="images/drawing.jpg"><img src="images/drawing.jpg" alt="A drawing sheet of the thruster in three views and an isometric view, with ordinate dimensions, hole and thread callouts and a note for the engraved name" loading="lazy"></a>
@@ -202,6 +202,9 @@ footer p + p { margin-top: 6px; }
       <div><h4>Sheet metal</h4><p>Flanges, hems, jogs and corners, with a flat pattern and a table of the bends for the shop.</p></div>
       <div><h4>2D designs</h4><p>Laser-cut plates and panels on a board of their own, with layers and hatching. Export to DXF, SVG and PDF.</p></div>
       <div><h4>Materials</h4><p>Density, Young's modulus, thermal expansion and magnetism from datasheets. The mass of each part and of the assembly.</p></div>
+      <div><h4>Analysis</h4><p>Stress, heat and natural frequencies of a part or an assembly, meshed with gmsh and solved in the app.</p></div>
+      <div><h4>Measure</h4><p>Exact sizes, distances and angles in parts and assemblies, with rulers and grids laid on the model.</p></div>
+      <div><h4>Render view</h4><p>Lighting set-ups, materials, finishes and colors, with reflections, glass and a shadow on the ground.</p></div>
       <div><h4>3D printing</h4><p>A check of the part against the bed of a Bambu Lab printer, with 3MF or STL output.</p></div>
       <div><h4>Export</h4><p>STEP, STL, 3MF, OBJ, GLB, PLY and DXF files. Pictures as PNG and movies as MP4.</p></div>
     </div>
