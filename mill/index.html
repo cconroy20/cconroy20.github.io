@@ -148,10 +148,10 @@ figure a { cursor: zoom-in; }
     <div class="feature">
       <div class="text">
         <h3>Very large assemblies</h3>
-        <p>Mill efficiently handles assemblies containing more than a million  parts. </p>
+        <p>Mill efficiently handles assemblies containing more than a million parts. </p>
       </div>
       <figure>
-        <video src="images/large-assembly.mp4" poster="images/large-assembly.jpg" width="1440" height="960" autoplay muted loop playsinline aria-label="An instrument assembly turning once while its parts move apart and back together"></video>
+        <video src="images/large-assembly.mp4" poster="images/large-assembly.jpg" width="1440" height="960" autoplay muted loop playsinline aria-label="An instrument assembly turning once while the parts move apart and back together"></video>
         <figcaption>An instrument assembly of 555,916 placed parts, in a movie made with Export &gt; Movie.</figcaption>
       </figure>
     </div>
@@ -160,7 +160,7 @@ figure a { cursor: zoom-in; }
       <div class="text">
         <h3>Automatic drawings</h3>
         <p>Export &gt; Drawing lays out the views at a standard scale. The dimensions, hole callouts and geometric tolerancing (ASME Y14.5) are read from the solid.</p>
-        <p>A check lists the holes, faces and edges that the sheet does not dimension. Most items come with a button that closes the gap, such as a view to turn on or a hidden dimension to show. Assembly drawings carry balloons and a parts list. Parts of the same shape share a balloon and a line of the parts list, even where the file does not link the parts. A sheet saves as PDF or DXF.</p>
+        <p>A check lists the holes, faces and edges that the sheet does not dimension. Most items come with a button that closes the gap, such as a view to turn on or a hidden dimension to show. Assembly drawings have balloons and a parts list. Parts of the same shape share a balloon and a line of the parts list, even if the file does not link the parts. A sheet saves as PDF or DXF.</p>
       </div>
       <figure>
         <a href="images/drawing.jpg"><img src="images/drawing.jpg" alt="A drawing sheet of the thruster in three views and an isometric view, with ordinate dimensions, hole and thread callouts and a note for the engraved name" loading="lazy"></a>
@@ -171,10 +171,10 @@ figure a { cursor: zoom-in; }
     <div class="feature">
       <div class="text">
         <h3>Importing files</h3>
-        <p>Mill opens SolidWorks parts and assemblies from SolidWorks 2015 and later. Where the features of a part rebuild, the part opens with a feature list that can be edited.  STEP, DXF and SVG files open as well.</p>
+        <p>Mill opens SolidWorks parts and assemblies from SolidWorks 2015 and later. When Mill can rebuild the features of a part, the part opens with a feature list that can be edited. STEP, DXF and SVG files open as well.</p>
       </div>
       <figure>
-        <a href="images/solidworks.jpg"><img src="images/solidworks.jpg" alt="A machined test part opened from a SolidWorks file, with its feature list in the left panel" loading="lazy"></a>
+        <a href="images/solidworks.jpg"><img src="images/solidworks.jpg" alt="A machined test part opened from a SolidWorks file, with the feature list in the left panel" loading="lazy"></a>
         <figcaption>A test part of the NIST MBE PMI project, opened from the SolidWorks file.</figcaption>
       </figure>
     </div>
@@ -216,11 +216,11 @@ figure a { cursor: zoom-in; }
       <div class="text">
         <h3>Analysis</h3>
         <p>The Analyze tool finds the stress, the temperature and the natural frequencies of a part or an assembly. Gmsh, built into the app, meshes the solids. The solver runs on all the cores of the computer.</p>
-        <p>In an assembly, parts that touch are bonded. Bought parts such as lenses and cameras can enter as rigid masses, and rubber mounts as springs. Probed faces report their motion and tilt under the loads or in each mode. A movie shows the lowest modes side by side, each moving at a speed in proportion to its frequency. An assembly with 1.6 million unknowns solves in just over a minute on a 10-core Mac.</p>
+        <p>In an assembly, parts that touch are bonded. Bought parts such as lenses and cameras can enter as rigid masses, and rubber mounts as springs. Probed faces report their motion and tilt under the loads or in each mode. A movie shows the lowest modes side by side, each moving at a speed in proportion to the frequency of the mode. An assembly with 1.6 million unknowns solves in just over a minute on a 10-core Mac.</p>
       </div>
       <figure>
         <a href="images/analysis.jpg"><img src="images/analysis.jpg" alt="The thruster colored by displacement under a side load on the nozzle, with the Analysis results panel at the right" loading="lazy"></a>
-        <figcaption>The thruster held at its flange under a 2,000 N side load on the nozzle, with the motion drawn 50 times larger.</figcaption>
+        <figcaption>The thruster held at the flange under a 2,000 N side load on the nozzle, with the motion drawn 50 times larger.</figcaption>
       </figure>
     </div>
   </div>
